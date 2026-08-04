@@ -1,7 +1,7 @@
 def dummy_function():
     print("Dummy commit for Git")
 
-value = 100
+value = 500
 status = "active"
 
 if value > 0:
